@@ -50,8 +50,25 @@ The Transport Layer Security (TLS) protocol will protect the privacy of user lin
 
 <consider things like accessibility, capacity, availability, performance, privacy, quality, scalability, testability, usability, security, etc... and how we'll address them>
 
+FitCzar's solution should satisfy the following non-functional requirements:
+
+Accessibility: The Web app should be accessible for users with disabilities.
+Capacity: The system should be able to handle a large number of users.
+Availability: The Web app should be available 24/7.
+Performance: The Web app should be responsive and efficient.
+Privacy: User data should be kept confidential and secure.
+Quality: The Web app should have a high level of quality and be free of defects.
+Testability: The system should be easy to test.
+Usability: The Web app should be easy to use and intuitive.
+Security: The system should be secure and prevent unauthorized access to user data.
+
+
 
 ## Assumptions
+The Web app will be developed using HTML and JavaScript with Node.js.
+The analysis program will be developed using Node.js.
+The database will be developed using NoSQL (Mongoose) and Node.js.
+The development will follow the Scrum methodology with two-week sprints.
 
 particularly about the architecture
 
