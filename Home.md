@@ -42,9 +42,16 @@ Development will follow the Scrum methodology with two-week sprints.
 
 ## Non-Functional Requirements
 
+FitCzar will be offered free of charge to any user who creates an account.  For these users, it will be supported by advertisements.  For a small monthly subscription fee, paid users will instead have access to support services, including coaching and live consultations.
+
+At launch, FitCzar will focus on a modest set of the most popular fitness activities:  weight loss, and common types of exercises.  Additional regimens will be added as the service grows.
+
+The Transport Layer Security (TLS) protocol will protect the privacy of user links to the service.  The privacy of stored user data will be protected by encryption provided by the hosting services.
+
 <consider things like accessibility, capacity, availability, performance, privacy, quality, scalability, testability, usability, security, etc... and how we'll address them>
 
 
 ## Assumptions
 
-<particularly about the architecture>
+particularly about the architecture
+
