@@ -39,7 +39,7 @@ Development will follow the Scrum methodology with two-week sprints.
 
 ### Context
 
-[[/blob/main/Context.png]]
+[[https://github.com/kapilparsodkar/FitCzar-fitness-App/blob/main/Context.png]]
 
 <architecture models go here, once we have them>
 
