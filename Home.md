@@ -37,6 +37,10 @@ Development will follow the Scrum methodology with two-week sprints.
 
 ## Solution Design
 
+### Context
+
+[[/blob/main/Context.png]]
+
 <architecture models go here, once we have them>
 
 
