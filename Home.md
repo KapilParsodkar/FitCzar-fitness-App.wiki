@@ -49,7 +49,7 @@ Below are the Context, Container, and Component portions of the C4 architectural
 
 ### Component
 
-<in progress>
+[in progress]
 
 
 ## Non-Functional Requirements
@@ -81,6 +81,7 @@ Security: The system should be secure and prevent unauthorized access to user da
 
 
 ## Assumptions
+
 The Web app will be developed using HTML and JavaScript with Node.js.
 The analysis program will be developed using Node.js.
 The database will be developed using NoSQL (Mongoose) and Node.js.
