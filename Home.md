@@ -1,4 +1,6 @@
-# Solution Overview
+# FitCzar Wiki
+
+## Solution Overview
 
 FitCzar is a planned Web application for assisting users as they pursue customized health and fitness goals.  It will track progress, make recommendations, accept user choices and updates, and optionally connect users with resources to support their health and fitness journey.
 
