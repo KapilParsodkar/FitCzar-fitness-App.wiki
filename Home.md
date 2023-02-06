@@ -1,5 +1,6 @@
 # FitCzar Wiki
 
+
 ## Solution Overview
 
 FitCzar is a planned Web application for assisting users as they pursue customized health and fitness goals.  It will track progress, make recommendations, accept user choices and updates, and optionally connect users with resources to support their health and fitness journey.
@@ -25,20 +26,25 @@ The database will store all data and recommendations for each user, updated by t
 
 The three components of FitCzar will run on one or more hosting services.
 
-The Web application will be HTML-based, and will use JavaScript developed with Node.js for accepting and displaying information.  Kapil Parsodkar and Alan Clark will share responsibility for developing this component of the system.
+The **Web application** will be HTML-based, and will use JavaScript developed with Node.js for accepting and displaying information.  Kapil Parsodkar and Alan Clark will share responsibility for developing this component of the system.
 
-The back-end analysis program will be developed primarily by Kapil and Arun Rao Nayineni using Node.js.
+The **back-end analysis program** will be developed primarily by Kapil and Arun Rao Nayineni using Node.js.
 
-The database will be developed using NoSQL (Mongoose) and Node.js.
+The **database** will be developed using NoSQL (Mongoose) and Node.js.
 
 Development will follow the Scrum methodology with two-week sprints.
 
 
 ## Solution Design
 
+<architecture models go here, once we have them>
+
 
 ## Non-Functional Requirements
+
+<consider things like accessibility, capacity, availability, performance, privacy, quality, scalability, testability, usability, security, etc... and how we'll address them>
 
 
 ## Assumptions
 
+<particularly about the architecture>
