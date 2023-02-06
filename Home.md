@@ -87,5 +87,23 @@ The analysis program will be developed using Node.js.
 The database will be developed using NoSQL (Mongoose) and Node.js.
 The development will follow the Scrum methodology with two-week sprints.
 
-particularly about the architecture
+A microservices architecture for FitCzar would involve breaking down the application into smaller, independent services that can each be developed, deployed, and maintained independently. Each service would be responsible for a specific business capability and would communicate with other services through APIs.
+
+FitCzar app could be divided into below microservices:
+
+User Service: This service would handle user authentication, registration, and profile management. It would store user information in MongoDB.
+
+Exercise Service: This service would manage all data related to exercises such as types of exercises, descriptions, and calories burned.
+
+Workout Service: This service would manage information related to user workouts such as dates, exercises performed, and the sets and reps of each exercise.
+
+Goal Service: This service would manage the user's fitness goals and track their progress towards those goals.
+
+Recommendation Service: This service would provide personalized exercise recommendations based on the user's fitness level, goals, and workout history.
+
+Each of these services would be deployed and managed independently and would communicate with each other through APIs, allowing for greater scalability, flexibility, and resilience. The use of Node.js, JavaScript, and MongoDB would provide a fast and efficient development environment for the microservices architecture.
+
+
+
+
 
