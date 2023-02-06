@@ -47,6 +47,10 @@ Below are the Context, Container, and Component portions of the C4 architectural
 
 [[https://github.com/kapilparsodkar/FitCzar-fitness-App/blob/main/Container.png]]
 
+### Component
+
+<in progress>
+
 
 ## Non-Functional Requirements
 
