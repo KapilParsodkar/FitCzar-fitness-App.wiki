@@ -56,16 +56,22 @@ At launch, FitCzar will focus on a modest set of the most popular fitness activi
 
 The Transport Layer Security (TLS) protocol will protect the privacy of user links to the service.  The privacy of stored user data will be protected by encryption provided by the hosting services.
 
-FitCzar's solution should satisfy the following non-functional requirements:
-
 Accessibility: The Web app should be accessible for users with disabilities.
+
 Capacity: The system should be able to handle a large number of users.
+
 Availability: The Web app should be available 24/7.
+
 Performance: The Web app should be responsive and efficient.
+
 Privacy: User data should be kept confidential and secure.
+
 Quality: The Web app should have a high level of quality and be free of defects.
+
 Testability: The system should be easy to test.
+
 Usability: The Web app should be easy to use and intuitive.
+
 Security: The system should be secure and prevent unauthorized access to user data.
 
 
