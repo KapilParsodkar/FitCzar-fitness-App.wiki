@@ -37,6 +37,8 @@ Development will follow the Scrum methodology with two-week sprints.
 
 ## Solution Design
 
+Below are the Context, Container, and Component portions of the C4 architectural model for FitCzar.
+
 ### Context
 
 [[https://github.com/kapilparsodkar/FitCzar-fitness-App/blob/main/Context.png]]
@@ -51,8 +53,6 @@ FitCzar will be offered free of charge to any user who creates an account.  For 
 At launch, FitCzar will focus on a modest set of the most popular fitness activities:  weight loss, and common types of exercises.  Additional regimens will be added as the service grows.
 
 The Transport Layer Security (TLS) protocol will protect the privacy of user links to the service.  The privacy of stored user data will be protected by encryption provided by the hosting services.
-
-<consider things like accessibility, capacity, availability, performance, privacy, quality, scalability, testability, usability, security, etc... and how we'll address them>
 
 FitCzar's solution should satisfy the following non-functional requirements:
 
