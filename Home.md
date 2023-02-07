@@ -3,9 +3,34 @@
 
 ## Solution Overview
 
-FitCzar is a planned Web application for assisting users as they pursue customized health and fitness goals.  It will track progress, make recommendations, accept user choices and updates, and optionally connect users with resources to support their health and fitness journey.
+FitCzar is a Web application for assisting users as they pursue customized health and fitness goals.  It will track progress, make recommendations, accept user choices and updates, and optionally connect users with resources to support their health and fitness journey.
 
-It will be available free of charge, but will have a paid version that provides additional support and resources.
+Purpose
+The purpose of this app is to provide users with a comprehensive and convenient platform for tracking their fitness progress and goals. Whether you're a seasoned fitness enthusiast or just starting out, the app is designed to help you reach your fitness goals and stay on track.
+
+It will be available free of charge but will have a paid version that provides additional support and resources.
+
+
+Features
+Track your daily activity, including steps taken, calories burned, and distance traveled
+
+Set and track fitness goals, including weight loss, muscle building, and endurance training
+
+Access a library of exercises, with detailed instructions and animations to ensure proper form
+
+Connect with friends and share your progress and motivate each other to reach your goals
+
+Personalized meal plans and nutrition tracking, with a database of foods and their calorie content
+
+Get insights and analysis on your progress, with graphs and charts to help you understand your fitness journey
+
+
+Technical Requirements
+
+The Fitness App requires a smartphone or tablet with iOS 12.0 or higher, or Android 5.0 or higher
+
+The app requires an active internet connection for full functionality
+
 
 FitCzar will consist of the following three components:
 
