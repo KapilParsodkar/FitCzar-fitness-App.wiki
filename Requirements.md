@@ -1,3 +1,2 @@
-# Requirements
 
 [coming soon!]
