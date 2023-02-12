@@ -128,6 +128,7 @@ Recommendation Service: This service would provide personalized exercise recomme
 
 Each of these services would be deployed and managed independently and would communicate with each other through APIs, allowing for greater scalability, flexibility, and resilience. The use of Node.js, JavaScript, and MongoDB would provide a fast and efficient development environment for the microservices architecture.
 
+## Requirements
 
 
 
