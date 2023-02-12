@@ -127,10 +127,3 @@ Goal Service: This service would manage the user's fitness goals and track their
 Recommendation Service: This service would provide personalized exercise recommendations based on the user's fitness level, goals, and workout history.
 
 Each of these services would be deployed and managed independently and would communicate with each other through APIs, allowing for greater scalability, flexibility, and resilience. The use of Node.js, JavaScript, and MongoDB would provide a fast and efficient development environment for the microservices architecture.
-
-## Requirements
-
-[coming soon!]
-
-
-
