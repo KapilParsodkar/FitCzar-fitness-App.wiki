@@ -149,12 +149,12 @@ End-of-Sprint-1 Project Status Update
 | User Story-1: Initial App Set up Backend -- Arun Rao Nayineni | ✅ | 100%  |
 | User Story-2: Create endpoints for '/register' and '/login' - Backend -- Arun Rao Nayineni |  🔶 | 50%  |
 | User Story-3: Create mock screens for '/register' and '/login' - UI/UX -- Kapil/Alan | 🔶 | 50%  |
-| ... | ✅ | 100% |
+|:--|:--|:-- |
 
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
 
-The project is in its initial phase. The initial App has been set up and the basic features('/register' and '/login') have been completed for the backend .
+The project is in its initial phase. The initial App has been set up and the basic features('/register' and '/login') have been completed for the backend.
 
 ## Team Status Summary:
 The team will continue with the development of the mock-up screens.
