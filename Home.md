@@ -155,7 +155,7 @@ End-of-Sprint-1 Project Status Update
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
 
-The project is in its initial phase. The initial App has been set up and the basic features('/register' and '/login') have been completed for the backend.
+The project is in its initial phase. The initial App has been set up and the basic features('/register' and '/login') are in progress for the backend.
 
 ## Team Status Summary:
 The team will continue with the development of the mock-up screens.
