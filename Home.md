@@ -210,8 +210,8 @@ No other comments
 | User Story-1: Create endpoints for '/register' and '/login' - Backend -- Arun Rao Nayineni | ✅ | 100%  |
 | User Story-2: Create mock screens for '/register' and '/login' - UI/UX -- Kapil/Alan | 🔶 | 80%  |
 | User Story-3: Create endpoints for '/register' and '/login' - UI/UX -- Kapil/Alan | 🔶 | 60%  |
-| User Story-1: Create endpoints for '/workouts' (workouts feature)  - Backend -- Arun Rao Nayineni | 🔶 | 55%  |
-|:--|:--|
+| User Story-4: Create endpoints for '/workouts' (workouts feature)  - Backend -- Arun Rao Nayineni | 🔶 | 55%  |
+|:--|:--|:--|
 
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
