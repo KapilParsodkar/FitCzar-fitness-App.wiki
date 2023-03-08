@@ -132,7 +132,7 @@ End-of-Sprint-1 Project Status Update
 
 # Project {FitCzar} Status Update
 ## {END} of Sprint 1
-## Date:  2023-02-15 - 2023-03-01
+## Date:  2023-02-15 - 2023-02-28
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
@@ -192,7 +192,7 @@ No other comments
 
 # Project {FitCzar} Status Update
 ## {MID} of Sprint 2
-## Date:  2023-02-15 - 2023-03-01
+## Date:  2023-03-01 - 2023-03-07
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
