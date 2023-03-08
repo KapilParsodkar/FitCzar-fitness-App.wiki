@@ -210,6 +210,7 @@ No other comments
 | User Story-1: Create endpoints for '/register' and '/login' - Backend -- Arun Rao Nayineni | ✅ | 100%  |
 | User Story-2: Create mock screens for '/register' and '/login' - UI/UX -- Kapil/Alan | 🔶 | 80%  |
 | User Story-3: Create endpoints for '/register' and '/login' - UI/UX -- Kapil/Alan | 🔶 | 60%  |
+| User Story-1: Create endpoints for '/workouts' (workouts feature)  - Backend -- Arun Rao Nayineni | 🔶 | 55%  |
 | ... | ✅ | 100% |
 
 
@@ -229,7 +230,7 @@ The team will continue with the development of the mock-up screens and parallell
 
 * **Arun Rao Nayineni**: Working on the user profile Authentication
     
-  **Next week:** Create the workouts feature for backend.
+  **Next week:** Work on the workouts feature for the backend.
 
 * **Alan**: Upskilling on React Js and working on creating mock screens.
 
@@ -237,7 +238,7 @@ The team will continue with the development of the mock-up screens and parallell
 
 * **Kapil Parsodkar**: Working on creating mock screens for '/register' and '/login'.
 
-  **Next week:**  Continue Working on creating mock screens for features user profile and workouts.
+  **Next week:**  Continue Working on creating mock screens for features user profiles and workouts.
 
 ## Past week team activities:
 
