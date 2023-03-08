@@ -149,6 +149,7 @@ End-of-Sprint-1 Project Status Update
 | User Story-1: Initial App Set up Backend -- Arun Rao Nayineni | ✅ | 100%  |
 | User Story-2: Create endpoints for '/register' and '/login' - Backend -- Arun Rao Nayineni |  🔶 | 50%  |
 | User Story-3: Create mock screens for '/register' and '/login' - UI/UX -- Kapil/Alan | 🔶 | 50%  |
+| User Story-4: Upskilling on React Js - UI -- Alan |✅ | 100%  |
 |:--|:--|:-- |
 
 
@@ -206,10 +207,9 @@ No other comments
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| User Story-1: Initial App Set up Backend -- Arun Rao Nayineni | ✅ | 100%  |
-| User Story-2: Create endpoints for '/register' and '/login' - Backend -- Arun Rao Nayineni | ✅ | 100%  |
-| User Story-3: Create mock screens for '/register' and '/login' - UI/UX -- Kapil/Alan | 🔶 | 80%  |
-| User Story-4: Create endpoints for '/register' and '/login' - UI/UX -- Kapil/Alan | 🔶 | 60%  |
+| User Story-1: Create endpoints for '/register' and '/login' - Backend -- Arun Rao Nayineni | ✅ | 100%  |
+| User Story-2: Create mock screens for '/register' and '/login' - UI/UX -- Kapil/Alan | 🔶 | 80%  |
+| User Story-3: Create endpoints for '/register' and '/login' - UI/UX -- Kapil/Alan | 🔶 | 60%  |
 | ... | ✅ | 100% |
 
 
