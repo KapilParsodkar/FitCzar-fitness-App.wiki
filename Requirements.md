@@ -15,7 +15,7 @@ This actor can be a human user, or one of the system components.
 * The app should provide the option to reset the user’s password if they forget it.
 * The app should maintain the user’s session until they explicitly log out.
 
-## User Requirements
+## 1) User Requirements
 101.	As a potential user, I want to register and create a profile so that I can track my progress and access personalized recommendations.
 102.	As a user, I want to set fitness goals (e.g. weight loss, muscle building, endurance training) and track my progress so that I can see how I’m doing and adjust my activities as needed.
 103.	As a user, I want to access a library of exercises with detailed instructions and animations so I can learn proper form and technique.
@@ -28,7 +28,7 @@ This actor can be a human user, or one of the system components.
 110.	As a user, I want to identify equipment, spaces, and activities that I have access to and am willing to use so that the app supports activities that fit my circumstances.
 111.	As a user, I want to identify my physical needs and impediments to the app so that it doesn’t recommend activities I can’t or won’t do.
 
-## Front-End Requirements
+## 2) Front-End Requirements
 201.	As the FitCzar web app, I want to relay user registration data to the back-end program so that a new user can create an account.
 202.	As the FitCzar web app, I want to relay user login data to the back-end program so that it will grant an existing user access to their account.
 203.	As the FitCzar web app, I want to display the reason for failed access attempts to the user so that they’ll know to try again.
@@ -42,7 +42,7 @@ This actor can be a human user, or one of the system components.
 211.	As the FitCzar web app, I want to encourage the user to list any equipment, facilities, spaces, or activities they have access to and are willing to use so that the back-end program can take them into account in its recommendations.
 212.	As the FitCzar web app, I want to enable the user to list any physical needs or impediments so that the back-end program can take them into account in its recommendations.  {This can include health conditions, and also such things as lack of access to the safe spaces, equipment, or support necessary for certain activities.}
 
-## Back-End Requirements
+## 3) Back-End Requirements
 301.	As the FitCzar back-end program, I want to authenticate login requests from the web app so that I grant access only to registered users.
 302.	As the FitCzar back-end program, I want to register accounts for validated new users so that they can begin using the service.
 303.	As the FitCzar back-end program, I want to reject new-user requests that have the same registration ID as existing accounts so that existing accounts are protected.
