@@ -209,6 +209,7 @@ No other comments
 | User Story-1: Initial App Set up Backend -- Arun Rao Nayineni | ✅ | 100%  |
 | User Story-2: Create endpoints for '/register' and '/login' - Backend -- Arun Rao Nayineni | ✅ | 100%  |
 | User Story-3: Create mock screens for '/register' and '/login' - UI/UX -- Kapil/Alan | 🔶 | 50%  |
+| User Story-4: Create endpoints for '/register' and '/login' - UI/UX -- Kapil/Alan | 🔶 | 40%  |
 | ... | ✅ | 100% |
 
 
