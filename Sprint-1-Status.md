@@ -2,7 +2,7 @@ Sprint 1 Project Status Update
 
 # Project {FitCzar} Status Update
 ## {END} of Sprint 1
-## Date:  2023-02-15 - 2023-02-28
+## Dates:  2023-02-21 - 2023-03-07
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
