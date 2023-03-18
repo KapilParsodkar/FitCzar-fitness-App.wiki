@@ -1,6 +1,6 @@
 # Project {FitCzar} Status Update
 ## {MID} of Sprint 2
-## Dates:  2023-03-01 to 2023-03-07
+## Dates:  2023-03-07 to 2023-03-28
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
