@@ -1,6 +1,6 @@
 # Project {FitCzar} Status Update
 ## {MID} of Sprint 2
-## Date:  2023-03-01 - 2023-03-07
+## Dates:  2023-03-01 to 2023-03-07
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
@@ -39,7 +39,7 @@ The team will continue with the development of the mock-up screens and parallell
     
   **Next week:** Work on the workouts feature for the backend.
 
-* **Alan**: Upskilling on React Js and working on creating mock screens.
+* **Alan**: Upskilling on React Js and working on creating login and user profile screens.
 
   **Next week:** Create frontend for '/register' and '/login'.
 
