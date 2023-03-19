@@ -39,9 +39,9 @@ The team will continue with the development of the mock-up screens and parallell
     
   **Next week:** Work on the workouts feature for the backend.
 
-* **Alan**: Upskilling on React Js and working on creating login and user profile screens.
+* **Alan**: Upskilling on React Js. User login screen complete; user profile screen in progress.
 
-  **Next week:** Create frontend for '/register' and '/login'.
+  **Next week:** Expand profile and activities screens to include more user choices.
 
 * **Kapil Parsodkar**: Working on creating mock screens for '/register' and '/login'.
 
