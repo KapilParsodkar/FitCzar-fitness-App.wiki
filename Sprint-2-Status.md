@@ -26,7 +26,7 @@
 The project is in its initial phase. The initial App has been set up and the basic features('/register' and '/login') have been completed for the backend.
 
 ## Team Status Summary:
-The team will continue with the development of the mock-up screens and parallelly work on the front end.
+The team will continue with the development of the mock-up screens, and work in parallel on the front end, comparing and borrowing techniques.
 
 ## Team Goals for the upcoming week: 
 - Integration of '/register' and '/login' features on the front end.
