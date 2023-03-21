@@ -52,6 +52,7 @@ The team will continue with the development of the mock-up screens and parallell
 Description of activities in the past week and who was involved
 
 * Working group meeting (ALL) 03/04/2023
+* Working group meeting (ALL) 03/20/2023
 
 
 ## Team Project Decisions:
