@@ -24,7 +24,7 @@ Progress reporting and analytics | ⛔️ | 0%
 Social interaction and community features | ⛔️ | 0%
 |:--|:--|:--|
 
-## Current Project Status Summary:   GREEN 
+## Current Project Status Summary:   ✅ 
 Our team has completed the planned tasks for Sprint 2, including user registration and authentication. User profile creation and editing are complete, and the fitness goal tracking and recommendation system is in progress.
 
 ## Team Status Summary:
