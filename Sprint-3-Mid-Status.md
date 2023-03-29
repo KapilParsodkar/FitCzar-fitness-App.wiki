@@ -1,4 +1,4 @@
-## Project {FitCzar} Status Update
+## Project FitCzar Status Update
 ## {MID} of Sprint 3
 ## Dates:  2023-03-07 to 2023-03-28
 ## Major Project Feature Summary:
@@ -28,7 +28,7 @@ Social interaction and community features | ⛔️ | 0%
 Our team has completed the planned tasks for Sprint 2, including user registration and authentication. User profile creation and editing are complete, and the fitness goal tracking and recommendation system is in progress.
 
 ## Team Status Summary:
-We are on schedule and have successfully completed the tasks planned for Sprint 2. Our team has been actively collaborating and communicating to ensure a smooth workflow. We have already planned the tasks for Sprint 3 and assigned them to individual team members.
+We are on schedule for the tasks planned for Sprint 3. Our team has been actively collaborating and communicating to ensure a smooth workflow.
 
 ## Team Goals for the upcoming week: 
 -Complete user profile creation and editing
@@ -38,7 +38,7 @@ We are on schedule and have successfully completed the tasks planned for Sprint 
 -Set up Jest and automate GitHub actions
 
 ## Individual Team Member Status:
-* **Arun Rao Nayineni**: Integrated MongoDB Atlas. Led team meetings, coordinated tasks and assignments, documented project progress, and ensured effective communication among team members.
+* **Arun Rao Nayineni**: Integrated API with MongoDB Atlas. Led team meetings, coordinated tasks and assignments, documented project progress, and ensured effective communication among team members.
 
 **Next week:** Continue working on recommendation features.
 
