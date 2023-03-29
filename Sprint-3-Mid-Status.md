@@ -18,7 +18,7 @@ User registration and authentication | ✅ | 100%
 User profile creation and editing | ✅ |  100%
 Fitness goal tracking and recommendations | ⛔️ | 10%
 Nutrition tracking and meal planning | ⛔️ | 0%
-Workout scheduling and tracking | ⛔️ | 0%
+Workout scheduling and tracking | ⛔️ | 30%
 Resource integration (e.g. trainers, nutritionists) | ⛔️ | 0%
 Progress reporting and analytics | ⛔️ | 0%
 Social interaction and community features | ⛔️ | 0%
