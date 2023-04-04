@@ -1,6 +1,6 @@
 ## Project FitCzar Status Update
 ## {MID} of Sprint 3
-## Dates:  2023-03-07 to 2023-03-28
+## Sprint Dates:  2023-03-27 to 2023-04-11
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
