@@ -59,6 +59,7 @@ Description of activities in the past week and who was involved
 * Working group meeting (ALL) 03/20/2023
 * Sprint review and planning (ALL) 03/22/23
 * API discussion (Alan and Arun) 03/26/23
+* Front-end code discussion (ALL) 04/03/23
 
 ## Team Project Decisions:
 * No changes since last week
