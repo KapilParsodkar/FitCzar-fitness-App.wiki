@@ -1,5 +1,5 @@
 ## Project FitCzar Status Update
-## {MID} of Sprint 3
+## END of Sprint 3
 ## Sprint Dates:  2023-03-27 to 2023-04-11
 ## Major Project Feature Summary:
 
@@ -25,10 +25,10 @@ Social interaction and community features | ⛔️ | 0%
 |:--|:--|:--|
 
 ## Current Project Status Summary:   ✅ 
-Our team has completed the planned tasks for Sprint 2, including user registration and authentication. User profile creation and editing are complete, and the fitness goal tracking and recommendation system is in progress.
+Our team has completed the planned tasks for Sprint 3, including user registration and authentication. User profile creation and editing are complete, and the fitness goal tracking and recommendation system is in progress.
 
 ## Team Status Summary:
-We are on schedule for the tasks planned for Sprint 3. Our team has been actively collaborating and communicating to ensure a smooth workflow.
+We are on schedule for the tasks planned for Sprint 4. Our team has been actively collaborating and communicating to ensure a smooth workflow.
 
 ## Team Goals for the upcoming week: 
 -Complete user profile creation and editing
@@ -55,9 +55,8 @@ We are on schedule for the tasks planned for Sprint 3. Our team has been activel
 
 Description of activities in the past week and who was involved
 
-* Working group meeting (ALL) 03/04/2023
-* Working group meeting (ALL) 03/20/2023
-* Sprint review and planning (ALL) 03/22/23
+* Working group meeting (ALL) 04/03/2023
+* Sprint review and planning (ALL) 04/04/23
 * API discussion (Alan and Arun) 03/26/23
 * Front-end code discussion (ALL) 04/03/23
 
