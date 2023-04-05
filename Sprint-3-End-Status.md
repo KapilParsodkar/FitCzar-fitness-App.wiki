@@ -1,6 +1,6 @@
 ## Project FitCzar Status Update
 ## END of Sprint 3
-## Sprint Dates:  2023-03-27 to 2023-04-11
+## Sprint Dates:  2023-03-27 to 2023-04-04
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
@@ -18,7 +18,7 @@ User registration and authentication | ✅ | 100%
 User profile creation and editing | ✅ |  100%
 Fitness goal tracking and recommendations | ⛔️ | 10%
 Nutrition tracking and meal planning | ⛔️ | 0%
-Workout scheduling and tracking | ⛔️ | 30%
+Workout scheduling and tracking | ⛔️ | 50%
 Resource integration (e.g. trainers, nutritionists) | ⛔️ | 0%
 Progress reporting and analytics | ⛔️ | 0%
 Social interaction and community features | ⛔️ | 0%
