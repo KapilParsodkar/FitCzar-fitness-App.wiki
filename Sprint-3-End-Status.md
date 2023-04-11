@@ -46,7 +46,7 @@ We are on schedule for the tasks planned for Sprint 4. Our team has been activel
 
  **Next week:** Expand profile and activities screens to include more user choices.
 
-* **Kapil Parsodkar**: Working on the Register/sign-up and homepage for the front end.
+* **Kapil Parsodkar**: Adding different workouts in each exercise page
 
  **Next week:** Help with setting fitness goals and enter biometrics.
 
