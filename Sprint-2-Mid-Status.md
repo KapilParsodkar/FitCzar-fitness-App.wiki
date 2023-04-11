@@ -43,7 +43,7 @@ The team will continue with the development of the mock-up screens, and work in 
 
   **Next week:** Expand profile and activities screens to include more user choices.
 
-* **Kapil Parsodkar**: Working on creating mock screens for '/register' and '/login'.
+* **Kapil Parsodkar**: Working on creating mock screens for '/register' and '/login'. Did User login authentication in backend with protected route in frontend 
 
   **Next week:**  Continue Working on creating mock screens for features user-profiles and workouts.
 
