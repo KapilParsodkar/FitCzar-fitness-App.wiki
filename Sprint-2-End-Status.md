@@ -46,7 +46,7 @@ We are on schedule and have successfully completed the tasks planned for Sprint 
 
  **Next week:** Expand profile and activities screens to include more user choices.
 
-* **Kapil Parsodkar**: Working on the Register and homepage for the frontend. Integrated backend with frontend . modified database improved UI. Did authentication called meetings regularly distributed work balancing both teams on frontend and backend 
+* **Kapil Parsodkar**: Working on the Register and homepage for the frontend. Integrated backend with frontend . modified database improved UI. Did authentication called meetings regularly distributed work balancing both teams on frontend and backend was able to pass information from backend login to profile page frontend
 
  **Next week:** Help with nutrition tracking and meal planning.
 
