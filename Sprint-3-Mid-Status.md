@@ -46,7 +46,7 @@ We are on schedule for the tasks planned for Sprint 3. Our team has been activel
 
  **Next week:** Expand profile and activities screens to include more user choices.
 
-* **Kapil Parsodkar**: Working on the Register and homepage for the frontend.
+* **Kapil Parsodkar**:working on creating exercises pages with Questionnaire the user will access to get routed to exercise suitable for him .did meetings with both teams
 
  **Next week:** Help with nutrition tracking and meal planning.
 
