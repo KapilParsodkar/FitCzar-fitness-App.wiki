@@ -1,6 +1,6 @@
 ## Project FitCzar Status Update
 ## START of Sprint 4
-## Sprint Dates:  2023-04-04 to 2023-04-25
+## Sprint Dates:  2023-04-11 to 2023-04-25
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
