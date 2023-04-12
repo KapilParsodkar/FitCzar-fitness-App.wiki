@@ -38,7 +38,7 @@ We are on schedule for the tasks planned for Sprint 4. Our team has been activel
 
 **Next week:** Work on workout history.
 
-* **Alan**: Started work on a user profile screen.
+* **Alan**: Started work on a user profile screen.  Was traveling, and not making any contributions for about 5 days.
 
  **Next week:** Expand profile and activities screens to include more user choices.
 
