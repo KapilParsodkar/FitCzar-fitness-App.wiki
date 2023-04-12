@@ -28,10 +28,10 @@ Our team has begun planning the tasks for Sprint 4, which will include completio
 We are on schedule for the tasks planned for Sprint 4. Our team has been actively collaborating and communicating to ensure a smooth workflow.
 
 ## Team Goals for the upcoming week: 
--Complete user profile creation and editing
--Work on implementing fitness goal tracking and recommendations
--Begin development of workout scheduling and tracking features
--Set up Jest and automate GitHub actions
+* Complete user profile creation and editing
+* Work on implementing fitness goal tracking and recommendations
+* Begin development of workout scheduling and tracking features
+* Set up Jest and automate GitHub action
 
 ## Individual Team Member Status:
 * **Arun Rao Nayineni**: Integrated API with MongoDB Atlas. Led team meetings, coordinated tasks and assignments, documented project progress, and ensured effective communication among team members.
