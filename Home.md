@@ -66,6 +66,7 @@ Below are the Context, Container, and Component portions of the C4 architectural
 
 ### Context
 
+[image 1](https://github.com/kapilparsodkar/FitCzar-fitness-App/images/Context.png)
 [[https://github.com/kapilparsodkar/FitCzar-fitness-App/images/Context.png]]
 
 ### Container
