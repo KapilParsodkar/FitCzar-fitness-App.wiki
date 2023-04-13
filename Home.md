@@ -62,7 +62,7 @@ Development will follow the Scrum methodology with two-week sprints.
 
 ## Solution Design
 
-Below are the Context, Container, and Component portions of the C4 architectural model for FitCzar.
+Below are the Context, Container, and Component portions of the C4 architectural model for FitCzar, and an incomplete image of the front end's logical flow.
 
 ### Context
 
@@ -75,6 +75,10 @@ Below are the Context, Container, and Component portions of the C4 architectural
 ### Component
 
 [in progress]
+
+### Flow
+
+[[https://github.com/kapilparsodkar/FitCzar-fitness-App/blob/main/images/project flow.png]]
 
 
 ## Non-Functional Requirements
