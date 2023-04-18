@@ -51,6 +51,8 @@ We are on schedule for the tasks planned for Sprint 4. Our team has been activel
 
 Description of activities in the past week and who was involved
 * Working group meeting (ALL) 04/11/2023
+* Meeting about front-end data controls (Alan and Kapil) 04/16/2023
+* Meeting about front end/back end communication (ALL) 04/17/2023
 
 ## Team Project Decisions:
 * Need to upload a list of goals for the user to select from the back end
