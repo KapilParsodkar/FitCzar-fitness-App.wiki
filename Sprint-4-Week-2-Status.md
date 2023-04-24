@@ -16,8 +16,8 @@
 |:--|:--|:-- |
 User registration and authentication | ✅ | 100%
 User profile creation and editing | ✅ |  100%
-Fitness goal tracking and recommendations | ⛔️ | 25%
-Workout scheduling and tracking | ⛔️ | 55%
+Fitness goal tracking and recommendations | 🔶 | 25%
+Workout scheduling and tracking | 🔶 | 55%
 Social interaction and community features | ⛔️ | 0%
 |:--|:--|:--|
 
