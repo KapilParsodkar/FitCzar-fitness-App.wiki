@@ -28,9 +28,9 @@ Our team is finishing up the tasks for Sprint 4, which include completion of the
 We have finished most of what we planned for Sprint 4.  Our team has been actively collaborating and communicating to ensure a smooth workflow.
 
 ## Individual Team Member Status:
-* **Arun Rao Nayineni**: Integrated API with MongoDB Atlas. Led team meetings, coordinated tasks and assignments, documented project progress, and ensured effective communication among team members.
+* **Arun Rao Nayineni**: Automated test cases on GitHub using Jest. Led team meetings, coordinated tasks and assignments, documented project progress, and ensured effective communication among team members.
 
-* **Alan**: Adding new exercises that the user can select and view.  Attempting to improve the exercise-selection options.
+* **Alan**: Added new exercises that the user can select and view.  Attempting to improve the exercise-selection options.
 
 * **Kapil Parsodkar**: Passing profile data to the back end.  Completing an exercise-selection page.
 
