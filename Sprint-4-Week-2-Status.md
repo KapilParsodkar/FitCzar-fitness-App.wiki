@@ -38,7 +38,8 @@ We have finished most of what we planned for Sprint 4.  Our team has been active
 ## Past week's team activities:
 
 Description of activities in the past week and who was involved
-* Working group meeting (ALL) 04/23/2023
+* Working group meeting (ALL) focused on presentation - 04/23/2023
+* Working group meeting (ALL) focused on code improvements and Web hosting - 04/24/2023
 
 ## Team Project Decisions:
 * Focus on preparing the final presentation and our statements about the project.
